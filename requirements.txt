@@ -1,0 +1,5 @@
+﻿telethon>=1.36
+aiogram>=3.15
+pydantic>=2.12
+aiosqlite>=0.20
+python-dotenv>=1.0
